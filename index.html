@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartQuiz - Interactive Quiz App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="quiz-card" id="quizCard" aria-live="polite">
+        <header class="quiz-header">
+          <p class="eyebrow">Interactive Assessment</p>
+          <h1>SmartQuiz</h1>
+          <div class="progress-row">
+            <span id="progressText">Question 1 of 6</span>
+            <span id="answeredText">Answered: 0/6</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </header>
+
+        <section class="quiz-body" id="quizBody">
+          <h2 class="question-title" id="questionText"></h2>
+          <p class="question-subtitle" id="questionTypeLabel"></p>
+          <div class="options" id="optionsContainer"></div>
+        </section>
+
+        <footer class="quiz-actions">
+          <button class="btn" id="prevBtn" type="button">Previous</button>
+          <button class="btn btn-secondary" id="clearBtn" type="button">Clear</button>
+          <button class="btn btn-primary" id="nextBtn" type="button">Next</button>
+          <button class="btn btn-primary" id="submitBtn" type="button" hidden>
+            Submit Quiz
+          </button>
+        </footer>
+      </section>
+
+      <section class="result-card" id="resultCard" hidden>
+        <p class="eyebrow">Quiz Completed</p>
+        <h2>Your Result</h2>
+        <p class="score" id="scoreText">0 / 6</p>
+        <p class="score-sub" id="scorePercent">0%</p>
+        <p class="summary" id="summaryText"></p>
+        <button class="btn btn-primary" id="restartBtn" type="button">Retake Quiz</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
